@@ -3,9 +3,6 @@ from flask_sqlalchemy import SQLAlchemy
 from flask_cors import CORS
 
 app = Flask(__name__)
-CORS(app)
-
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///simple.db'
 db = SQLAlchemy(app)
 
 class Todo(db.Model):
